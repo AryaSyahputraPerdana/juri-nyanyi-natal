@@ -1,0 +1,6 @@
+# Video kontestan terlalu besar untuk GitHub — jangan pernah di-commit
+*.MOV
+*.mov
+*.mp4
+*.wav
+.DS_Store

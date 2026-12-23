@@ -1,0 +1,497 @@
+{
+  "event": {
+    "title": "Lomba Nyanyi Natal Antar Komsel",
+    "theme": "Christmas Song",
+    "scoring_note": "Skor 0-10, dikonversi ke bobot. Semakin tinggi semakin baik."
+  },
+  "duplicate_check": {
+    "found": true,
+    "items": [
+      "Komsel Bersukacita .MOV",
+      "Komsel Bersukacita .mp4"
+    ],
+    "status": "BERBEDA",
+    "note": "Bukan duplikat identik. Durasi berbeda jauh (2:45 vs 1:44), isi file berbeda (hash), karakter audio sangat berbeda (versi MOV bersih; versi MP4 keras, terdistorsi, 3,8% sinyal terpotong), dan kontur melodi tidak selaras (korelasi 0,46; pembanding satu rekaman yang sama menghasilkan 0,99). Profil nada keduanya cukup mirip, jadi kemungkinan lagu yang sama dari Komsel yang sama namun direkam berbeda. Keduanya dinilai terpisah dengan label 'versi MOV' dan 'versi MP4'. Saran untuk panitia: konfirmasi ke Komsel Bersukacita apakah file MP4 dimaksudkan sebagai penggantian atau penampilan yang berbeda."
+  },
+  "contestants": [
+    {
+      "contestant_id": "Komsel Berkelimpahan.mov",
+      "display_name": "Komsel Berkelimpahan",
+      "file_name": "Komsel Berkelimpahan.mov",
+      "accessible": true,
+      "theme_flag": "MEMENUHI",
+      "scores": {
+        "pitch": 8.7,
+        "rhythm": 6.3,
+        "technique": 9.0,
+        "expression": 8.0,
+        "articulation": 7.2,
+        "performance": 6.0,
+        "theme_fit": 5.0,
+        "cohesion": 8.3,
+        "harmony": 7.9
+      },
+      "weighted_score": 7.42,
+      "score_display": "7.4 / 10",
+      "star_rating": 3.7,
+      "confidence": "Sedang",
+      "public_summary": "Penampilan paling lengkap: nada stabil, masuknya lagu yang serentak, dan dinamika yang hidup, dengan perkembangan aransemen menjelang akhir. Penampilan terpanjang (5:42) namun kualitasnya terjaga sampai akhir.",
+      "strengths": [
+        "Intonasi stabil — terbaik kedua di lomba ini",
+        "Masuknya nada bersama-sama terasa paling rapi selevel dengan peserta teratas lainnya",
+        "Dinamika keras-lembut paling hidup",
+        "Ada perkembangan tangga nada menjelang akhir yang memperkaya aransemen"
+      ],
+      "improvement_notes": [
+        "Intonasi melandai pada 3:10–3:20 dan menjelang akhir lagu",
+        "Harmoni dua suara masih jarang terdengar — kebanyakan satu melodi bersama"
+      ],
+      "evidence": [
+        {
+          "timestamp": "2:35–2:50",
+          "note": "Bagian dengan intonasi paling stabil (salah satu terbaik di seluruh lomba)"
+        },
+        {
+          "timestamp": "3:10–3:20",
+          "note": "Intonasi mulai melandai"
+        },
+        {
+          "timestamp": "4:40–5:41",
+          "note": "Perubahan tangga nada (modulasi) — ciri aransemen yang berkembang"
+        },
+        {
+          "timestamp": "5:30–5:40",
+          "note": "Bagian akhir dengan intonasi kurang stabil"
+        },
+        {
+          "timestamp": "0:00–1:00",
+          "note": "Denyut stabil sekitar 70 ketukan per menit"
+        }
+      ]
+    },
+    {
+      "contestant_id": "Komsel Damai Sejahtera .MOV",
+      "display_name": "Komsel Damai Sejahtera",
+      "file_name": "Komsel Damai Sejahtera .MOV",
+      "accessible": true,
+      "theme_flag": "MEMENUHI",
+      "scores": {
+        "pitch": 9.5,
+        "rhythm": 6.6,
+        "technique": 7.5,
+        "expression": 7.7,
+        "articulation": 7.6,
+        "performance": 6.0,
+        "theme_fit": 5.0,
+        "cohesion": 7.0,
+        "harmony": 8.0
+      },
+      "weighted_score": 7.21,
+      "score_display": "7.2 / 10",
+      "star_rating": 3.6,
+      "confidence": "Sedang",
+      "public_summary": "Nada paling bersih dan konsisten sepanjang lomba; paduan suara terasa rapat dan tenang. Sedikit tertinggal dalam variasi keras-lembut dibanding juara satu.",
+      "strengths": [
+        "Intonasi paling akurat dan paling konsisten — 75% bagian lagu tergolong stabil (tertinggi)",
+        "Tangga nada terjaga nyaris sempurna dari awal sampai akhir",
+        "Paduan satu melodi (unison) paling rapat"
+      ],
+      "improvement_notes": [
+        "Variasi dinamika dan aransemen bisa lebih berkembang",
+        "Intonasi sedikit menurun pada 2:50–3:05"
+      ],
+      "evidence": [
+        {
+          "timestamp": "0:00–0:10",
+          "note": "Bagian pembuka dengan intonasi paling stabil sepanjang lomba"
+        },
+        {
+          "timestamp": "2:40–3:00",
+          "note": "Bagian dengan intonasi sangat stabil"
+        },
+        {
+          "timestamp": "2:50–3:05",
+          "note": "Bagian dengan intonasi paling kurang stabil"
+        },
+        {
+          "timestamp": "0:00–3:08",
+          "note": "Konsistensi tangga nada tertinggi (korelasi tonal 0,98 tanpa pergeseran)"
+        }
+      ]
+    },
+    {
+      "contestant_id": "Komsel Anugerah.MOV",
+      "display_name": "Komsel Anugerah",
+      "file_name": "Komsel Anugerah.MOV",
+      "accessible": true,
+      "theme_flag": "MEMENUHI",
+      "scores": {
+        "pitch": 8.5,
+        "rhythm": 6.9,
+        "technique": 7.5,
+        "expression": 7.8,
+        "articulation": 7.3,
+        "performance": 6.0,
+        "theme_fit": 5.0,
+        "cohesion": 8.3,
+        "harmony": 7.4
+      },
+      "weighted_score": 7.16,
+      "score_display": "7.2 / 10",
+      "star_rating": 3.6,
+      "confidence": "Sedang",
+      "public_summary": "Kekompakan dan irama yang solid sepanjang lagu, dengan masuknya nada yang rapi. Nada umumnya baik, tetapi fokus sedikit menurun di menit-menit akhir.",
+      "strengths": [
+        "Masuknya nada terasa serentak — salah satu yang terbaik",
+        "Denyut lagu stabil dari awal sampai akhir",
+        "Bagian awal hingga pertengahan intonasi cukup terjaga"
+      ],
+      "improvement_notes": [
+        "Intonasi menurun menjelang akhir lagu",
+        "Variasi harmoni suara masih bisa diperkaya",
+        "Kejelasan kata dapat ditingkatkan"
+      ],
+      "evidence": [
+        {
+          "timestamp": "0:05–0:30",
+          "note": "Bagian dengan intonasi paling stabil pada penampilan ini"
+        },
+        {
+          "timestamp": "3:25–3:40",
+          "note": "Bagian dengan intonasi paling kurang stabil"
+        },
+        {
+          "timestamp": "0:00–0:40",
+          "note": "Denyut lagu paling kuat di awal penampilan"
+        },
+        {
+          "timestamp": "0:00–3:41",
+          "note": "Keluarga tempo konsisten sekitar 52 ketukan per menit di seluruh bagian"
+        }
+      ]
+    },
+    {
+      "contestant_id": "Komsel Kasih Karunia.MOV",
+      "display_name": "Komsel Kasih Karunia",
+      "file_name": "Komsel Kasih Karunia.MOV",
+      "accessible": true,
+      "theme_flag": "MEMENUHI",
+      "scores": {
+        "pitch": 8.0,
+        "rhythm": 6.9,
+        "technique": 7.5,
+        "expression": 7.6,
+        "articulation": 8.2,
+        "performance": 6.0,
+        "theme_fit": 5.0,
+        "cohesion": 8.3,
+        "harmony": 6.0
+      },
+      "weighted_score": 6.96,
+      "score_display": "7.0 / 10",
+      "star_rating": 3.5,
+      "confidence": "Sedang",
+      "public_summary": "Ritme paling mantap dengan masuknya nada yang serentak. Kelemahan utama: suara berpasangan (harmoni) nyaris tidak terdengar dan kestabilan nada menurun di pertengahan.",
+      "strengths": [
+        "Denyut lagu paling jelas dan stabil — bagian awal terkuat di lomba",
+        "Kekompakan masuk nada terbaik, selevel dengan peserta teratas",
+        "Intonasi bagian pembuka terjaga"
+      ],
+      "improvement_notes": [
+        "Harmonisasi dua suara bisa diperkaya — saat ini nyaris seluruhnya satu melodi",
+        "Kestabilan nada menurun pada 2:10–2:45",
+        "Bentuk frasa keras-lembut kurang berkembang"
+      ],
+      "evidence": [
+        {
+          "timestamp": "0:00–0:15",
+          "note": "Bagian dengan intonasi paling stabil"
+        },
+        {
+          "timestamp": "2:10–2:20",
+          "note": "Intonasi mulai melandai"
+        },
+        {
+          "timestamp": "2:35–2:50",
+          "note": "Bagian dengan intonasi paling kurang stabil"
+        },
+        {
+          "timestamp": "0:00–1:12",
+          "note": "Denyut terkuat di seluruh lomba pada sepertiga awal"
+        }
+      ]
+    },
+    {
+      "contestant_id": "Komsel Bersukacita .MOV",
+      "display_name": "Komsel Bersukacita (versi MOV)",
+      "file_name": "Komsel Bersukacita .MOV",
+      "accessible": true,
+      "theme_flag": "MEMENUHI",
+      "scores": {
+        "pitch": 7.7,
+        "rhythm": 6.9,
+        "technique": 7.4,
+        "expression": 7.8,
+        "articulation": 6.2,
+        "performance": 6.0,
+        "theme_fit": 5.0,
+        "cohesion": 7.0,
+        "harmony": 7.5
+      },
+      "weighted_score": 6.84,
+      "score_display": "6.8 / 10",
+      "star_rating": 3.4,
+      "confidence": "Sedang",
+      "public_summary": "Ekspresi lagu terasa hidup dan ritmenya stabil, tetapi awalan nada sering kurang serentak sehingga kesan kekompakan berkurang.",
+      "strengths": [
+        "Bentuk frasa keras-lembut tergolong baik",
+        "Denyut lagu stabil sepanjang penampilan",
+        "Intonasi bagian awal cukup terjaga"
+      ],
+      "improvement_notes": [
+        "Awalan nada kurang tajam/serentak — rata-rata transisi terlebar di antara peserta (kemungkinan gaya mengalir atau kurang sinkron)",
+        "Intonasi menurun pada 1:00–1:20",
+        "Ada pergeseran tonal singkat di 0:40 yang perlu dijaga"
+      ],
+      "evidence": [
+        {
+          "timestamp": "0:10–0:30",
+          "note": "Bagian dengan intonasi paling stabil"
+        },
+        {
+          "timestamp": "1:00–1:20",
+          "note": "Bagian dengan intonasi paling kurang stabil"
+        },
+        {
+          "timestamp": "0:40",
+          "note": "Pergeseran tonal sesaat pada pertengahan frasa"
+        },
+        {
+          "timestamp": "0:00–2:45",
+          "note": "Denyut stabil sekitar 78 ketukan per menit; serangan lagu tergolong paling lebar/transisi paling lama"
+        }
+      ]
+    },
+    {
+      "contestant_id": "Komsel Berkemenangan .MOV",
+      "display_name": "Komsel Berkemenangan",
+      "file_name": "Komsel Berkemenangan .MOV",
+      "accessible": true,
+      "theme_flag": "MEMENUHI",
+      "scores": {
+        "pitch": 7.7,
+        "rhythm": 6.4,
+        "technique": 7.0,
+        "expression": 7.3,
+        "articulation": 5.8,
+        "performance": 6.0,
+        "theme_fit": 5.0,
+        "cohesion": 5.9,
+        "harmony": 6.8
+      },
+      "weighted_score": 6.49,
+      "score_display": "6.5 / 10",
+      "star_rating": 3.2,
+      "confidence": "Sedang",
+      "public_summary": "Tempo paling konsisten dari awal sampai akhir dan sesekali terdengar dua suara berpasangan. Kekompakan masuk nada dan kejelasan kata masih bisa ditingkatkan.",
+      "strengths": [
+        "Kecepatan lagu paling konsisten — tidak berubah di semua bagian",
+        "Paling sering menampilkan dua suara berpasangan dibanding peserta lain",
+        "Nada cukup stabil dalam tiap frasa"
+      ],
+      "improvement_notes": [
+        "Awalan nada kurang serentak dibanding peserta lain",
+        "Kejelasan kata paling rendah di antara peserta (aktivitas suku kata sedikit)",
+        "Intonasi menurun pada 2:35–3:25"
+      ],
+      "evidence": [
+        {
+          "timestamp": "0:00–3:28",
+          "note": "Kecepatan lagu identik di seluruh sepertiga penampilan (tidak ada perubahan tempo)"
+        },
+        {
+          "timestamp": "1:50–2:35",
+          "note": "Bagian dengan intonasi paling stabil"
+        },
+        {
+          "timestamp": "2:35–3:25",
+          "note": "Bagian dengan intonasi paling kurang stabil"
+        },
+        {
+          "timestamp": "0:00–3:28",
+          "note": "Deteksi dua deret nada bersamaan tertinggi di lomba (±7% waktu nyanyian)"
+        }
+      ]
+    },
+    {
+      "contestant_id": "Komsel Bersukacita .mp4",
+      "display_name": "Komsel Bersukacita (versi MP4)",
+      "file_name": "Komsel Bersukacita .mp4",
+      "accessible": true,
+      "theme_flag": "MEMENUHI",
+      "scores": {
+        "pitch": 6.2,
+        "rhythm": 6.0,
+        "technique": 6.4,
+        "expression": 6.1,
+        "articulation": 6.0,
+        "performance": 6.0,
+        "theme_fit": 5.0,
+        "cohesion": 6.0,
+        "harmony": 5.9
+      },
+      "weighted_score": 5.94,
+      "score_display": "5.9 / 10",
+      "star_rating": 3.0,
+      "confidence": "Rendah",
+      "public_summary": "Rekaman sangat terdistorsi sehingga kualitas nyanyian sulit dinilai dengan pasti; sinyal nyanyian masih terdeteksi tetapi hampir semua detail hilang. Skor dimoderasi ke netral karena keandalan rekaman sangat rendah.",
+      "strengths": [
+        "Sinyal nyanyian tetap terdeteksi sepanjang rekaman meski audionya rusak berat",
+        "Ada beberapa momen reaksi penonton yang menunjukkan penampilan berlangsung langsung"
+      ],
+      "improvement_notes": [
+        "Ajukan ulang rekaman dengan kualitas audio yang baik agar penilaian dapat dilakukan secara adil",
+        "Bagian awal (0:00–0:15) terindikasi kurang stabil, meski pengukurannya tidak andal"
+      ],
+      "evidence": [
+        {
+          "timestamp": "0:37",
+          "note": "Kemungkinan reaksi penonton (tepuk tangan/seruan)"
+        },
+        {
+          "timestamp": "0:41–0:42",
+          "note": "Kemungkinan reaksi penonton"
+        },
+        {
+          "timestamp": "0:55",
+          "note": "Kemungkinan reaksi penonton"
+        },
+        {
+          "timestamp": "1:33–1:35",
+          "note": "Kemungkinan reaksi penonton"
+        },
+        {
+          "timestamp": "0:00–1:44",
+          "note": "Audio terdistorsi berat: 3,8% sinyal terpotong, hampir tak ada variasi dinamika (4 dB) — keandalan pengukuran ±14%"
+        }
+      ]
+    },
+    {
+      "contestant_id": "Komsel Berkat.mp4",
+      "display_name": "Komsel Berkat",
+      "file_name": "Komsel Berkat.mp4",
+      "accessible": true,
+      "theme_flag": "MEMENUHI",
+      "scores": {
+        "pitch": 5.5,
+        "rhythm": 5.6,
+        "technique": 6.7,
+        "expression": 7.4,
+        "articulation": 6.1,
+        "performance": 6.0,
+        "theme_fit": 5.0,
+        "cohesion": 6.1,
+        "harmony": 5.1
+      },
+      "weighted_score": 5.91,
+      "score_display": "5.9 / 10",
+      "star_rating": 3.0,
+      "confidence": "Sedang",
+      "public_summary": "Audio rekaman paling teredam di antara semua peserta; nada cenderung meleset hampir sepanjang lagu dan denyut lagu melemah di bagian akhir.",
+      "strengths": [
+        "Proporsi waktu bernyanyi terjaga baik — penampilan berlangsung penuh",
+        "Pola keras-lembut frasa cukup terbentuk"
+      ],
+      "improvement_notes": [
+        "Kestabilan nada perlu latihan intensif — bagian terbaiknya pun masih di bawah peserta lain",
+        "Denyut lagu melemah pada sepertiga akhir",
+        "Gunakan rekaman dengan audio lebih jernih agar penampilan bisa dinilai optimal"
+      ],
+      "evidence": [
+        {
+          "timestamp": "1:15–1:25",
+          "note": "Contoh bagian dengan intonasi kurang stabil (deviasi tertinggi)"
+        },
+        {
+          "timestamp": "1:25–2:07",
+          "note": "Denyut lagu melemah jelas di sepertiga akhir"
+        },
+        {
+          "timestamp": "1:59",
+          "note": "Puncak volume penampilan"
+        },
+        {
+          "timestamp": "0:00–2:07",
+          "note": "Audio terindikasi hasil kompresi berat (63 kbps) sehingga detail suara berkurang"
+        }
+      ]
+    }
+  ],
+  "ranking": [
+    {
+      "rank": 1,
+      "contestant_id": "Komsel Berkelimpahan.mov",
+      "weighted_score": 7.42
+    },
+    {
+      "rank": 2,
+      "contestant_id": "Komsel Damai Sejahtera .MOV",
+      "weighted_score": 7.21
+    },
+    {
+      "rank": 3,
+      "contestant_id": "Komsel Anugerah.MOV",
+      "weighted_score": 7.16
+    },
+    {
+      "rank": 4,
+      "contestant_id": "Komsel Kasih Karunia.MOV",
+      "weighted_score": 6.96
+    },
+    {
+      "rank": 5,
+      "contestant_id": "Komsel Bersukacita .MOV",
+      "weighted_score": 6.84
+    },
+    {
+      "rank": 6,
+      "contestant_id": "Komsel Berkemenangan .MOV",
+      "weighted_score": 6.49
+    },
+    {
+      "rank": 7,
+      "contestant_id": "Komsel Bersukacita .mp4",
+      "weighted_score": 5.94
+    },
+    {
+      "rank": 8,
+      "contestant_id": "Komsel Berkat.mp4",
+      "weighted_score": 5.91
+    }
+  ],
+  "podium": {
+    "winner": {
+      "contestant_id": "Komsel Berkelimpahan.mov",
+      "reason_public": "Kombinasi paling seimbang di lomba ini: nada stabil, masuknya lagu yang serentak, dinamika yang hidup, serta aransemen yang berkembang menjelang akhir. Penampilan terpanjang namun kualitasnya terjaga dari awal sampai akhir."
+    },
+    "runner_up": {
+      "contestant_id": "Komsel Damai Sejahtera .MOV",
+      "reason_public": "Nada paling bersih dan konsisten dari semua peserta, dengan paduan suara yang rapat dan tenang. Tertinggal tipis dalam variasi keras-lembut dan kekompakan masuk lagu."
+    },
+    "third_place": {
+      "contestant_id": "Komsel Anugerah.MOV",
+      "reason_public": "Kekompakan dan irama solid sepanjang lagu dengan masuknya nada yang rapi. Intonasi cukup baik, tetapi menurun pada bagian akhir."
+    }
+  },
+  "limitations": [
+    "Judul dan lirik lagu tidak dapat diverifikasi otomatis: fitur pengenalan suara tidak dapat dijalankan dari lingkungan ini, dan pencocokan melodi terhadap pustaka kidung Natal tidak lolos uji validasi (pola acak pun bisa 'cocok'). Karena itu skor tema diberi nilai netral 5,0 untuk SEMUA peserta dan tidak ada peserta yang diberi flag TIDAK MEMENUHI TEMA karena tidak ditemukan bukti pelanggaran. Panitia wajib memverifikasi judul lagu secara manual.",
+    "Visual tidak dapat dinilai dari isi gambar (perangkat analisis tidak dapat membaca makna dalam frame video). Skor 'pembawaan di panggung' diberi nilai netral 6,0 untuk semua peserta; hanya statistik objektif (terang dan gerakan) yang diakses, dan itu tidak dipakai untuk membedakan peserta.",
+    "Dua rekaman berkualitas rendah: 'Komsel Bersukacita .mp4' (audio terdistorsi berat, keandalan pengukuran sekitar 14%) dan 'Komsel Berkat.mp4' (audio terkompresi berat 63 kbps). Skornya dimoderasi ke arah netral dan diberi kepercayaan lebih rendah agar kualitas rekaman tidak mempengaruhi penilaian.",
+    "Penilaian berbasis analisis sinyal audio otomatis (deteksi nada, denyut, harmoni, dinamika) — bukan pendengaran manusia. Metrik intonasi diukur relatif terhadap referensi nada lokal masing-masing grup sehingga perbandingan antar peserta adil, tetapi bukan nilai absolut.",
+    "Deteksi dua suara berpasangan bersifat konservatif pada rekaman ruangan bergema; harmonisasi yang sesungguhnya ada mungkin tidak seluruhnya terdeteksi.",
+    "Selisih Juara 2 vs Juara 3 sangat tipis (0,06 poin) dan peringkat 7 vs 8 juga tipis (0,04 poin); posisi tersebut sebaiknya diverifikasi juri manusia.",
+    "Korelasi skor dengan durasi penampilan cukup tinggi secara kebetulan (peserta terkuat kebetulan paling panjang). Semua metrik dihitung sebagai laju/proporsi sehingga durasi tidak memberi keuntungan mekanis; urutan juga tidak searah durasi (contoh: Damai Sejahtera lebih pendek dari Anugerah dan Kasih Karunia namun peringkatnya lebih tinggi)."
+  ],
+  "fairness_note": "Skor tidak berkorelasi dengan jenis/register suara (korelasi -0,10, mendekati nol) sehingga tidak ada bias jenis suara, dan identitas/kelompok tidak digunakan dalam perhitungan. Pada file berkualitas baik, skor justru sedikit berkorelasi negatif dengan kualitas rekaman (-0,35) — artinya tidak ada keuntungan dari rekaman yang bagus. Moderasi keandalan diterapkan agar rekaman buruk tidak menang karena artefak pengukuran dan tidak dihukum berlebihan. Simulasi tiga juri (teknik vokal; musikalitas/tema; pembawaan/kekompakan) sepakat pada dua besar; posisi ketiga berbeda menurut sudut pandang juri.",
+  "disclaimer": "Hasil ini adalah rekomendasi AI untuk membantu penilaian, bukan keputusan final tanpa verifikasi manusia."
+}
